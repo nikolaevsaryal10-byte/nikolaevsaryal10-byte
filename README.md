@@ -30,4 +30,4 @@ C:\SARYAL> _
 
 ---
 
-<sub>SARYAL OS 1.0 · Sakha Republic · Just make it.</sub>
+<sub>TABIS OS · Sakha Republic · Just make it.</sub>
